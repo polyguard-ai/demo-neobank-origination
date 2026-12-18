@@ -2,6 +2,9 @@
   "name": "demo-neobank-origination",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "description": "Open-source demo: how Polyguard prevents fraud during neobank account origination.",
   "license": "MIT",
   "packageManager": "pnpm@9.0.0",
